@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+section {
+    min-height: 100vh;
+}
+
+/* HJEMMESIDE */
+
+/* NAV */
+nav {
+    background-color: rgb(34, 142, 200);
+}
+
+nav .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.logo-container {
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.2);
+    border-radius: 50%;
+}
+
+.logo-container:hover {
+    cursor: pointer;
+    background-color: rgba(0, 0, 0, 0.6);
+    transition: 0.5s;
+}
+
+.logo {
+    color: white;
+    font-size: 30px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+    font-size: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    background-color: rgba(0, 0, 0, 0.3);
+    padding: 15px;
+    border-radius: 10px;
+    color: white;
+    min-width: 100px;
+    display: flex;
+    justify-content: center;
+}
+
+.nav-links a:hover {
+    cursor: pointer;
+    background-color: rgba(0, 0, 0, 0.6);
+    transition: 0.5s;
+}
+
+/* HEADER */
+.header {
+    background-color: rgb(72, 177, 233);
+}
+
+.header .container {
+    padding: 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    color: var(--skum-hvit);
+    font-size: 50px;
+}
