@@ -114,10 +114,10 @@ footer .container {
 }
 
 .footer-links a {
+    cursor: pointer;
     text-decoration: none;
     color: var(--hsl-yale-blue);
     padding: 10px;
-
 }
 
 /* HJEMMESIDE */
