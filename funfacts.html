@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,11 +11,12 @@
         integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
+
 <body>
-      <nav>
+    <nav>
         <div class="container">
             <a href="index.html" class="logo-container">
-                    <i class="fa-solid fa-fish-fins logo"></i>
+                <i class="fa-solid fa-fish-fins logo"></i>
             </a>
 
             <div class="nav-links">
@@ -26,30 +28,88 @@
         </div>
     </nav>
 
-    <section>
-        <h2>10 fun facts om havet!</h2>
+    <section class="ff-section">
+        <div class="container">
 
-        <div class="grid-card">
-            <h3>Marianegropa</h3>
-            <p>Marianegropen er det dypeste punktet på jorda, og er over 11 000 meter ned. Hvis du la Mount Everest der, ville toppen fortsatt vært under vann.</p>
+            <h2 class="ff-title">Fun facts om havet!</h2>
+            <img class="bildepynt" src="./Bilder/fiskestrøm.png" alt="">
+
+            <div class="grid-section">
+
+                <div class="grid-card">
+                    <img src="./Bilder/havet.avif" alt="">
+                    <h3>Om havet</h3>
+                    <div class="grid-card-text">
+                        <div class="btn-container">
+                            <button class="visBtn mer">Vis mer</button>
+                            <button class="visBtn mindre">Vis mindre</button>
+                        </div>
+                        <ul class="visTekst havet-liste">
+                            <li>71 prosent av jordens overflate er dekket av havet</li>
+                            <li>Over 80 prosent av havet er uutforsket.</li>
+                            <li>Havet produserer mesteparten av oksygenet vårt. Rundt 50-70 % av alt oksygen på jorden
+                                kommer
+                                fra
+                                havets planteplankton, ikke fra regnskog.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="grid-card">
+                    <img src="./Bilder/marianegropa.jpg" alt="">
+                    <h3>Marianegropen</h3>
+                    <div class="grid-card-text">
+                        <div class="btn-container">
+                            <button class="visBtn mer">Vis mer</button>
+                            <button class="visBtn mindre">Vis mindre</button>
+                        </div>
+                        <p class="visTekst">Marianegropen er det dypeste punktet på jorda, og er over 11 000 meter ned.
+                            Hvis du la Mount Everest
+                            der,
+                            ville toppen fortsatt vært under vann.</p>
+                    </div>
+                </div>
+
+                <div class="grid-card">
+                    <img src="./Bilder/greatbarrierreef.jpg" alt="">
+                    <h3>The Great Barrier Reef</h3>
+                    <div class="grid-card-text">
+                        <div class="btn-container">
+                            <button class="visBtn mer">Vis mer</button>
+                            <button class="visBtn mindre">Vis mindre</button>
+                        </div>
+                        <p class="visTekst">Det store barrierrevet er verdens største korallrev-system og strekker seg
+                            over
+                            2 300 km langs kysten
+                            av
+                            Australia - så stort at det kan sees fra verdensrommet. Det er hjemsted for over 1 500
+                            fiskearter og
+                            600
+                            ulike koraltyper. Dessverre har over 50% av revet forsvunnet siden 1995 på grunn av
+                            korallblekning
+                            fra
+                            stigende havtemperaturer.</p>
+                    </div>
+                </div>
+
+            </div>
         </div>
-
-
-        <div class="grid-card">
-            <h3>The Great Barrier Reef</h3>
-            <p>Det store barrierrevet er verdens største korallrev-system og strekker seg over 2 300 km langs kysten av Australia – så stort at det kan sees fra verdensrommet. Det er hjemsted for over 1 500 fiskearter og 600 ulike koraltyper. Dessverre har over 50% av revet forsvunnet siden 1995 på grunn av korallblekning fra stigende havtemperaturer.</p>
-        </div>
-
-        <p>71 prosent av jordens overflate er dekket av havet</p>
-
-        <p>Over 80 prosent av havet er uutforsket. </p>
-
-        <p>Havet produserer mesteparten av oksygenet vårt. Rundt 50-70 % av alt oksygen på jorden kommer fra havets planteplankton, ikke fra regnskog.</p>
 
     </section>
 
+    <footer>
+        <div class="container">
+            <ul class="footer-links">
+                <a href="#">Contact</a>
+                <a href="#">About</a>
+                <a href="#">More</a>
+            </ul>
+        </div>
+
+    </footer>
 
 
-
+    <script src="script.js"></script>
 </body>
+
 </html>
